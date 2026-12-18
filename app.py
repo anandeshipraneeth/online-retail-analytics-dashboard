@@ -9,6 +9,16 @@ import plotly.graph_objects as go
 import streamlit as st
 from pathlib import Path
 
+import streamlit as st
+
+st.set_page_config(page_title="Deployment Test")
+
+st.title("Online Retail Analytics Dashboard")
+
+st.success("Streamlit is working successfully!")
+
+st.write("My application has been deployed.")
+
 st.set_page_config(page_title="Online Shoppers Conversion Dashboard", page_icon="🛒", layout="wide")
 
 # ---------------------------------------------------------------------------
