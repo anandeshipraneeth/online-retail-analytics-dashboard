@@ -1,4 +1,9 @@
 streamlit
+plotly
 pandas
 numpy
-plotly
+matplotlib
+seaborn
+scikit-learn
+ucimlrepo
+ipython
